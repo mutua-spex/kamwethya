@@ -1,0 +1,73 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, pink, gold);
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Each "page" section */
+.page {
+  display: none;
+  height: 100vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.page.active {
+  display: flex;
+}
+
+/* The "letter" look */
+.letter {
+  background: rgba(255,255,255,0.2);
+  border: 2px solid #fff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  animation: unfold 1s ease forwards;
+}
+
+@keyframes unfold {
+  from {transform: scaleY(0);}
+  to {transform: scaleY(1);}
+}
+
+/* Pictures layout */
+.pics img {
+  width: 45%;
+  margin: 5px;
+  border-radius: 10px;
+}
+
+/* Next button */
+.next-btn {
+  background-color: pink;
+  color: #333;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.next-btn:hover {
+  background-color: gold;
+}
+
+/* Balloons background */
+.balloons::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: url('https://cdn-icons-png.flaticon.com/512/2170/2170155.png');
+  background-repeat: repeat;
+  background-size: 80px 80px;
+  opacity: 0.1;
+}
