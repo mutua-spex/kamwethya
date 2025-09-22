@@ -71,3 +71,10 @@ body {
   background-size: 80px 80px;
   opacity: 0.1;
 }
+/* === Extra style for page 6 video === */
+#page6 video,
+#myVideo {
+  width: 100%;   /* full phone width */
+  height: auto;  /* keep aspect ratio */
+}
+
